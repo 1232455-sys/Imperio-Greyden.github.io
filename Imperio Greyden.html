@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imperio Greyden</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      color: #f5f0e6; /* color claro para resaltar sobre la imagen */
+      height: 100vh;
+      background: url("https://i.pinimg.com/736x/37/50/8a/37508aa8445a1efdac99426fdee021e4.jpg") no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      margin: 0;
+      text-shadow: 3px 3px 8px rgba(0,0,0,0.7); /* sombra para mejor lectura */
+      color: #ffd9b3; /* tono cálido que combina con la imagen */
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 300;
+      margin: 15px 0 50px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      color: #ffe6cc;
+    }
+
+    .menu {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .oval {
+      background: rgba(50, 30, 15, 0.7); /* tono oscuro semi-transparente */
+      padding: 20px 40px;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      color: #f5f0e6;
+    }
+
+    .oval:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: scale(1.05);
+      color: #fff;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+  <h1>IMPERIO GREYDEN</h1>
+  <h2>"Donde la oscuridad revela la verdad"</h2>
+
+  <div class="menu">
+    <a href="historia.html"><div class="oval">Historia</div></a>
+    <a href="castas.html"><div class="oval">Castas</div></a>
+    <a href="posiciones.html"><div class="oval">Posiciones Sociales</div></a>
+    <a href="clanes.html"><div class="oval">Clanes</div></a>
+  </div>
+</body>
+</html>
